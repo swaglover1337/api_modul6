@@ -1,0 +1,46 @@
+﻿<Window x:Class="api_modul6.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:api_modul6"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <StackPanel HorizontalAlignment="Center"
+                    VerticalAlignment="Center">
+
+            <StackPanel Orientation="Horizontal"
+                        HorizontalAlignment="Center">
+
+                <Button x:Name="GetDataButton"
+                        Content="Получить данные"
+                        Width="250"
+                        Height="60"
+                        Click="GetDataButton_Click"/>
+
+                <TextBlock x:Name="FullNameText"
+                           Width="400"
+                           VerticalAlignment="Center"
+                           TextWrapping="Wrap"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal"
+            HorizontalAlignment="Center">
+
+                <Button x:Name="CheckButton"
+            Content="Отправить результаты"
+            Width="250"
+            Height="60"
+            Click="CheckButton_Click"/>
+
+                <TextBlock x:Name="ResultText"
+               Width="400"
+               VerticalAlignment="Center"
+               TextWrapping="Wrap"/>
+            </StackPanel>
+
+
+        </StackPanel>
+    </Grid>
+</Window>
